@@ -5,7 +5,7 @@ As of right now, no. Despite this, you can install mods to the game which can ch
 
 **When do you plan on releasing builds of Faithful Dungeons?**
 
-As MC Dungeons has a vast amount of textures it may be a while until we officially release a public version. Once we have one, we will officially give builds on #announcements so stay tuned
+As MC Dungeons has a vast amount of textures it may be a while until we officially release a public version. Once we have one, we will officially give builds on our [Discord server](https://discord.gg/eeVpygu) or the [releases page](https://github.com/Faithful-Dungeons/Resource-Pack/releases) so stay tuned!
 
 
 **How can I get my hands on Minecraft Dungeons’ textures?**
